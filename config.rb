@@ -15,6 +15,10 @@ activate :i18n,
          mount_at_root: :en,
          lang_map: { fr: :acp, de: :solawi }
 
+# English legal pages, linked from every locale. Not localized.
+page "/terms/index.html", layout: false
+page "/dpa/index.html", layout: false
+
 configure :development do
   set :debug_assets, true
 end

@@ -1,4 +1,6 @@
-[![CSA Admin logo](https://csa-admin.org/images/logo-ac7d72c5.png)](https://csa-admin.org)
+<a href="https://csa-admin.org">
+  <img title="CSA/ACP/Solawi Admin logo" src="https://csa-admin.org/images/logo-23671d2e.svg" width="100">
+</a>
 
 # csa-admin.github.io
 
@@ -11,6 +13,8 @@ Public site for [CSA Admin](https://csa-admin.org). Three locales, one landing p
 | DE (Solawi) | `/solawi/` | https://admin.solawi-admin.org/demo/new |
 
 Middleman 4 + Tailwind v4 + Lucide icons (same set as the app). Copy lives in `locales/{en,fr,de}.yml`. Shared layout in `source/_index.erb`.
+
+Terms and the DPA are English only, at `/terms/` and `/dpa/`. Every locale footer links to them.
 
 ## Setup
 

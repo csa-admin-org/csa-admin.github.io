@@ -49,6 +49,8 @@ de:
     title2: "… und noch viel mehr!"
   footer:
     developed_by: CSA Admin wird mit Leidenschaft von %{author_link} entwickelt.
+    terms: Nutzungsbedingungen
+    dpa: Auftragsverarbeitungsvertrag
   faq:
     title: Häufige Fragen
     items:

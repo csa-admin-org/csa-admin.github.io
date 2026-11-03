@@ -49,6 +49,8 @@ en:
     title2: "… and much more!"
   footer:
     developed_by: CSA Admin is developed with passion by %{author_link}.
+    terms: Terms of Service
+    dpa: Data Processing Agreement
   faq:
     title: Common questions
     items:

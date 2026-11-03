@@ -60,7 +60,9 @@ jobs:
               "urlList":[
                 "https://csa-admin.org/",
                 "https://csa-admin.org/acp/",
-                "https://csa-admin.org/solawi/"
+                "https://csa-admin.org/solawi/",
+                "https://csa-admin.org/terms/",
+                "https://csa-admin.org/dpa/"
               ]
             }' \
             "https://api.indexnow.org/indexnow")

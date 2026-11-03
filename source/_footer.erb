@@ -28,7 +28,13 @@
     </strong>
   </div>
 
-  <p class="mt-4 md:mt-8 text-center text-sm text-gray-600">
+  <p class="mt-2 md:mt-8 text-center text-sm text-gray-600">
+    <%= locale_link_to t("footer.terms"), "/terms", class: "text-gray-600 font-normal" %>
+    <span class="px-1 text-gray-400 font-extralight text-xs" aria-hidden="true">/</span>
+    <%= locale_link_to t("footer.dpa"), "/dpa", class: "text-gray-600 font-normal" %>
+  </p>
+
+  <p class="mt-4 text-center text-sm text-gray-600">
     <%= I18n.t("footer.developed_by", author_link: link_to(data.site.author.name, data.site.author.website, class: 'whitespace-nowrap no-underline text-gray-600 font-normal', title: "thibaud.gg")) %>
   </p>
 </footer>

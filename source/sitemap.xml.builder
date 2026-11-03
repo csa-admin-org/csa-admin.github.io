@@ -29,4 +29,12 @@ xml.urlset('xmlns' => 'http://www.sitemaps.org/schemas/sitemap/0.9', 'xmlns:xhtm
     xml.tag!('xhtml:link', rel: 'alternate', hreflang: 'de', href: 'https://csa-admin.org/solawi/')
     xml.tag!('xhtml:link', rel: 'alternate', hreflang: 'x-default', href: 'https://csa-admin.org/')
   end
+
+  %w[terms dpa].each do |page|
+    xml.url do
+      xml.loc "https://csa-admin.org/#{page}/"
+      xml.changefreq 'yearly'
+      xml.priority '0.3'
+    end
+  end
 end
