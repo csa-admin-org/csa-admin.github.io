@@ -15,11 +15,14 @@ de:
   email: E-Mail
   features:
     activity:
-      description: Beteiligen sich deine Mitglieder an Feldarbeit oder der Vorbereitung der Lieferungen? CSA Admin unterstützt dich bei Planung, Koordination und Bestätigung der Einsätze.
+      description: Beteiligen sich deine Mitglieder an Feldarbeit oder der Vorbereitung der Lieferungen? CSA Admin unterstützt dich bei <strong>Planung, Koordination und Bestätigung</strong> der Einsätze.
       title: Mitgliederbeteiligung
+    analytics:
+      description: Verfolge, wie sich deine Solawi von Jahr zu Jahr entwickelt. Behalte <strong>Abonnements, Verlängerungen und Abrechnung</strong> sowie Abwesenheiten, Einsätze und Hofladen-Bestellungen direkt im Blick.
+      title: Statistiken
     basket_content:
-      description: Verteile deine Ernten effizient, indem du die Grösse oder den Preis der Anteile berücksichtigst, und behalte dabei stets den Wert deiner Anteile sowie den Ernteverlauf im Blick.
-      title: Anteilinhalt und -wert
+      description: Verteile deine Ernten effizient, indem du die Grösse oder den Preis der Anteile berücksichtigst, und behalte dabei stets den <strong>Wert deiner Anteile</strong> sowie den Ernteverlauf im Blick.
+      title: Anteilsinhalt und -wert
     billing:
       description: Erstellt und versendet QR-Rechnungen, überwacht tägliche Zahlungseingänge (EBICS), unterstützt <strong>SEPA-Lastschriften</strong> und verschickt automatisch Mahnungen.
       title: Automatisierte Abrechnung
@@ -27,22 +30,28 @@ de:
       description: Passe jede E-Mail individuell an, von Inhalt bis Stil. Ein integriertes <strong>Newsletter</strong>-System macht es möglich.
       title: Personalisierte Kommunikation
     deliveries:
-      description: Plane deine Lieferungen flexibel, egal ob zwei Lieferungen pro Woche oder jede zweite Woche. Abwesenheiten werden automatisch berücksichtigt.
+      description: Plane deine Lieferungen flexibel, egal ob zwei Lieferungen pro Woche oder jede zweite Woche. <strong>Abwesenheiten</strong> werden automatisch berücksichtigt.
       title: Lieferplan
+    maps:
+      description: Hilf zukünftigen Mitgliedern, das nächste Depot zu finden. Zeige eine <strong>interaktive Depotkarte</strong> direkt im Anmeldeformular und binde dieselbe Karte auf deiner Website ein.
+      title: Depotkarte
     memberships:
-      description: Anmeldeformular, Warteliste, <strong>Probianteile</strong>, Zusatzanteile, … alles ist vorhanden, um deine Mitglieder effizient zu verwalten. <strong>DSGVO/nDSG</strong>-konform.
+      description: Anmeldeformular, Warteliste, <strong>Probeanteile</strong>, Zusätze, … alles ist vorhanden, um deine Mitglieder effizient zu verwalten. <strong>DSGVO/nDSG</strong>-konform.
       title: Mitglieder und Abonnements
     opencode:
       description: Verfügbar in Französisch, Deutsch, Italienisch, Niederländisch und Englisch. CSA Admin ist zudem als %{opencode_link} unter der %{license_link} erhältlich, sodass du aktiv mitgestalten kannst.
       license: O'Saasy-Lizenz
       opencode: quelloffene Software
       title: Mehrsprachig und quelloffen
+    price_reductions:
+      description: Biete prozentuale oder feste <strong>Preisreduktionen</strong> auf Abonnements, optional mit Budgetgrenze. Teile einmalige oder unbegrenzte Aktionen per Link und QR-Code auf Flyern oder Geschenkgutscheinen.
+      title: Preisreduktionen und Aktionen
     renewal:
       description: Sende mit einem Klick eine <strong>Verlängerungsanfrage</strong> an alle Abonnenten. Eine <strong>Beitragsrunde</strong> ermöglicht danach solidarische Preisgestaltung.
       title: Vereinfachte Verlängerung
     shop:
-      description: Erweitere dein Angebot! Im integrierten Online-Shop können Abonnenten zusätzliche Produkte bestellen, inklusive Bestandsverwaltung.
-      title: Online-Shop
+      description: Erweitere dein Angebot! Im integrierten <strong>Hofladen</strong> können Abonnenten zusätzliche Produkte bestellen, inklusive Bestandsverwaltung.
+      title: Hofladen
     subtitle: "CSA Admin bietet dir eine breite Palette von Funktionen, die speziell für die Bedürfnisse der <span class='whitespace-nowrap'><strong class='text-logo-green'>So</strong>lidarischen <strong class='text-logo-green'>La</strong>nd<strong class='text-logo-green'>wi</strong>rtschaft</span> ausgerichtet wurden."
     subtitle2: "Jede Solawi ist einzigartig, daher sind einige Module optional, ganz nach deinem Bedarf. Weitere Bedürfnisse? Einfach fragen!"
     title: "Alles, was du brauchst …"
@@ -65,7 +74,7 @@ de:
       form: Anmeldeformular
       answer: Nein. Deine bestehende Website bleibt deine. CSA Admin ist das Backoffice. Nach der Einrichtung ist die Verwaltung auf admin.deine-solawi.de, der Mitgliederbereich auf mitglieder.deine-solawi.de. Das %{form_link} ist ein Link oder Button auf deiner Website.
     migration:
-      question: Können wir unsere bestehenden Mitglieder/Abos importieren?
+      question: Können wir unsere bestehenden Mitglieder/Abonnements importieren?
       answer: Ja, ganz einfach. Ich übernehme deine Daten beim Start, aus deiner Excel-Datei oder einem anderen Format. Der Import ist inklusive, ohne Aufpreis.
     data:
       question: Wo liegen die Daten?

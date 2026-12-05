@@ -17,8 +17,11 @@ en:
     activity:
       description: Do your members participate in fieldwork or basket preparation? Everything is provided to help you <strong>manage your activities</strong>, registrations, and validations of each participation.
       title: Member Participation
+    analytics:
+      description: Track how your CSA evolves from one year to the next. Follow <strong>memberships, renewals, and billing</strong>, plus absences, participation, and shop orders, right from your live data.
+      title: Analytics
     basket_content:
-      description: Efficiently distribute your harvests among all your subscribers based on basket size and price. Track how your basket value and vegetable mix evolve throughout the year.
+      description: Efficiently distribute your harvests among all your subscribers based on basket size and price. Track how your <strong>basket value</strong> and vegetable mix evolve throughout the year.
       title: Basket Content and Value
     billing:
       description: Create and send <strong>QR invoices</strong> with reference numbers by email, receive <strong>daily payment statements</strong> in your bank account (EBICS), support <strong>SEPA Direct Debit</strong>, and send reminders automatically.
@@ -27,16 +30,22 @@ en:
       description: Every email sent to your members can be easily modified. Choose the content and style that suits you. A sophisticated <strong>newsletter</strong> system is also integrated.
       title: Personalized Communication
     deliveries:
-      description: Easily plan your deliveries. Special needs, two deliveries per week? Every other week? It's possible! <strong>Absences</strong> are also automatically deducted.
+      description: Easily plan your deliveries. Special needs, two deliveries per week? Every other week? It's possible! <strong>Absences</strong> are also automatically taken into account.
       title: Delivery Schedule
+    maps:
+      description: Help future members find their nearest pickup location. Show an <strong>interactive depot map</strong> on your registration form and embed the same map on your public website.
+      title: Depot Maps
     memberships:
-      description: Registration form, waiting list, supporting members, <strong>trial baskets</strong>, supplements, … everything is provided to efficiently manage your members. <strong>GDPR/nFADP</strong> compliant.
+      description: Registration form, waiting list, supporting members, <strong>trial baskets</strong>, complements, … everything is provided to efficiently manage your members. <strong>GDPR/nFADP</strong> compliant.
       title: Members and Memberships
     opencode:
       description: Fully translated into English, French, German, Italian, and Dutch, CSA Admin is also developed as %{opencode_link} under the %{license_link}, so you can contribute and suggest improvements.
       license: O'Saasy license
       opencode: source-available code
       title: Multilingual and Source Available
+    price_reductions:
+      description: Offer percentage or fixed <strong>price reductions</strong> on memberships, with an optional budget limit. Share single-use or unlimited promotions with a link and QR code on flyers or gift cards.
+      title: Price Reductions and Promotions
     renewal:
       description: Is it the end of the year? With one click, quickly send a renewal request to all your subscribers. A <strong>renewal form</strong> and optional <strong>bidding round</strong> are available on their member account.
       title: Simplified Renewal
@@ -65,11 +74,11 @@ en:
       form: registration form
       answer: No. Your existing website stays yours. CSA Admin is the back office. Once set up, admin is at admin.your-csa.org and the member area at members.your-csa.org. The %{form_link} is a link or button on your site.
     migration:
-      question: Can we import our existing members/subscriptions?
+      question: Can we import our existing members/memberships?
       answer: Yes, easily. I import your data at setup, from your Excel file or another format. The import is included, no extra fee.
     data:
       question: Where is the data?
-      answer: On Hetzner in Nuremberg, Germany. Backups stay in Europe. GDPR/nDSG compliant. %{source_link} under the %{license_link}.
+      answer: On Hetzner in Nuremberg, Germany. Backups stay in Europe. GDPR/nFADP compliant. %{source_link} under the %{license_link}.
     self_host:
       question: Can I self-host?
       orgs: All the organizations above
@@ -97,14 +106,14 @@ en:
   pricing:
     title: Simple, fair pricing
     subtitle: of the amount invoiced through CSA Admin, billed once a year.
-    hosting: Fully managed hosting, GDPR/nDSG compliant
+    hosting: Fully managed hosting, GDPR/nFADP compliant
     security: Security updates, backups, and maintenance
     features_included: All features and continuous improvement
     emails: Email sending included (newsletters and notifications)
     support: Direct and personalized email support
     opencode: Source code available, no lock-in
     description: The cost grows with your size. Small CSAs pay little, larger ones are capped at 2,400 CHF/EUR per year.
-    description_bold: No add-ons, no setup fees, everything is included.
+    description_bold: No extra charges, no setup fees, everything is included.
     examples_title: A few examples
     invoiced: Invoiced through CSA Admin
     yearly_fee: Yearly cost

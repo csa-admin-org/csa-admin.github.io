@@ -17,8 +17,11 @@ fr:
     activity:
       description: Vos membres participent au travail dans les champs ou à la préparation des paniers? Tout est fourni pour vous aider à <strong>gérer vos activités</strong>, les inscriptions et les validations de chaque participation.
       title: Participation des membres
+    analytics:
+      description: Suivez l'évolution de votre ACP d'une année à l'autre. Consultez <strong>abonnements, renouvellements et facturation</strong>, ainsi qu'absences, participations et commandes d'épicerie, directement depuis vos données.
+      title: Statistiques
     basket_content:
-      description: Répartissez efficacement vos récoltes entre tous vos abonné·e·s, en fonction de la taille/prix des paniers. Suivez l'évolution de la valeur de vos paniers et des légumes au cours de l'année.
+      description: Répartissez efficacement vos récoltes entre tous vos abonné·e·s, en fonction de la taille/prix des paniers. Suivez l'évolution de la <strong>valeur de vos paniers</strong> et des légumes au cours de l'année.
       title: Contenu et valeur des paniers
     billing:
       description: Génération et envoi des <strong>factures QR</strong> avec numéro de référence par e-mail, <strong>relevé quotidien des paiements</strong> sur votre compte bancaire (EBICS), envoi des rappels, tout est automatisé!
@@ -27,8 +30,11 @@ fr:
       description: Chaque e-mail envoyé à vos membres peut être facilement modifié. Choisissez le contenu et le style qui vous conviennent. Un système sophistiqué de <strong>newsletter</strong> est également intégré.
       title: Communication personnalisée
     deliveries:
-      description: Planifiez facilement vos livraisons. Des besoins spéciaux, deux livraisons par semaine? Une semaine sur deux? C'est possible! Les <strong>absences</strong> sont également automatiquement déduites.
+      description: Planifiez facilement vos livraisons. Des besoins spéciaux, deux livraisons par semaine? Une semaine sur deux? C'est possible! Les <strong>absences</strong> sont également automatiquement prises en compte.
       title: Calendrier des livraisons
+    maps:
+      description: Aidez vos futurs membres à trouver le dépôt le plus proche. Affichez une <strong>carte interactive des dépôts</strong> sur votre formulaire d'inscription et intégrez la même carte sur votre site web.
+      title: Carte des dépôts
     memberships:
       description: Formulaire d'inscription, liste d'attente, <strong>paniers à l'essai</strong>, compléments, … tout est prévu pour gérer efficacement vos membres, en conformité avec le <strong>RGPD/nLPD</strong>.
       title: Membres et abonnements
@@ -37,11 +43,14 @@ fr:
       license: licence O'Saasy
       opencode: code ouvert
       title: Multilingue et code ouvert
+    price_reductions:
+      description: Offrez des <strong>réductions de prix</strong> fixes ou en pourcentage sur les abonnements, avec un budget plafonné si besoin. Partagez des promotions uniques ou illimitées par lien et QR code, sur prospectus ou bons cadeaux.
+      title: Réductions de prix et promotions
     renewal:
-      description: C'est la fin de l'année? En un clic, envoyez rapidement une demande de renouvellement à tous vos abonné·e·s. Un formulaire de <strong>renouvellement/résiliation</strong> les attend sur leur compte de membre.
+      description: C'est la fin de l'année? En un clic, envoyez rapidement une demande de renouvellement à tous vos abonné·e·s. Un <strong>formulaire de renouvellement</strong> et un <strong>tour d'engagement</strong> optionnel les attendent sur leur compte de membre.
       title: Renouvellement simplifié
     shop:
-      description: Proposez à vos abonné·e·s des <strong>produits supplémentaires</strong> pour agrémenter leur panier à chaque livraison. Un shop en ligne est à leur disposition sur leur compte de membre. Gestion des stocks incluse!
+      description: Proposez à vos abonné·e·s des <strong>produits supplémentaires</strong> pour agrémenter leur panier à chaque livraison. Une épicerie en ligne est à leur disposition sur leur compte de membre. Gestion des stocks incluse!
       title: Épicerie en ligne
     subtitle: CSA Admin vous offre un large éventail de fonctionnalités développées spécifiquement pour les besoins de <span class='whitespace-nowrap'>l'<strong class='text-logo-green'>A</strong>griculture <strong class='text-logo-green'>C</strong>ontractuelle de <strong class='text-logo-green'>P</strong>roximité</span>.
     subtitle2: Chaque ACP est unique, certains modules sont donc optionnels, à votre convenance. D'autres besoins? Il suffit de demander!
@@ -65,7 +74,7 @@ fr:
       form: formulaire d'inscription
       answer: Non. Votre site actuel reste le vôtre. CSA Admin est le back-office. Une fois en place, l'admin est sur admin.votre-acp.ch et l'espace membres sur membres.votre-acp.ch. Le %{form_link} s'ajoute avec un lien ou un bouton.
     migration:
-      question: On a déjà des membres/abos. Peut-on les importer?
+      question: On a déjà des membres/abonnements. Peut-on les importer?
       answer: Oui, très facilement! J'importe volontiers vos données lors de la mise en place, depuis votre fichier Excel ou un autre format. L'importation est incluse et n'est pas facturée en supplément.
     data:
       question: Où sont les données?
@@ -117,6 +126,6 @@ fr:
     description: Application web en code ouvert pour gérer efficacement votre ACP (Agriculture Contractuelle de Proximité). Explorez la démo, ou parlons-en.
     title: CSA Admin - Simplifiez la gestion de votre ACP
     path: /acp/
-  subtitle: Depuis 2014, %{orgs_link} en Suisse, en Allemagne et aux Pays-Bas utilisent CSA Admin et gèrent plus de <span class='font-semibold'>%{baskets_count} paniers</span> par an. Rejoignez-les !
+  subtitle: Depuis 2014, %{orgs_link} en Suisse, en Allemagne et aux Pays-Bas utilisent CSA Admin et gèrent plus de <span class='font-semibold'>%{baskets_count} paniers</span> par an. Rejoignez-les!
   subtitle_orgs_link: <span class="whitespace-nowrap">%{orgs_count} organisations</span>
   title: Simplifiez la gestion de <span class="whitespace-nowrap">votre %{org_name}.</span>
