@@ -42,13 +42,13 @@ Livereload is on. Locale switches in development are host-relative (`/`, `/acp/`
 
 ## Screenshots
 
-Hero mosaic images live in `source/images/screenshots/` (`{en,fr,de}-{dashboard,member,memberships}.webp`). Recapture them against the local demo admin hosts (puma-dev, not `localhost:3000`):
+Hero mosaic images live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships}.webp`). Recapture them against the local demo admin hosts (puma-dev, not `localhost:3000`):
 
 ```sh
 bin/screenshots
 ```
 
-Needs `agent-browser`, `cwebp`, the CSA Admin repo next to this one (or `CSA_ADMIN_ROOT`), and `AUTO_SIGN_IN_ADMIN_EMAIL` on:
+Needs `agent-browser`, `cwebp`, and `AUTO_SIGN_IN_ADMIN_EMAIL` on:
 
 | Locale | Admin |
 | --- | --- |

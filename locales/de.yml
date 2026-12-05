@@ -119,8 +119,8 @@ de:
     yearly_fee: Jahreskosten
     max: max
   screenshots:
+    analytics: Statistiken in der Verwaltung
     dashboard: Dashboard in der Verwaltung
-    member: Mitgliedsseite in der Verwaltung
     memberships: Abonnementsliste in der Verwaltung
   site:
     description: Quelloffene Webanwendung zur effizienten Verwaltung deiner Solawi (Solidarische Landwirtschaft). Entdecke die Demo, oder lass uns sprechen.

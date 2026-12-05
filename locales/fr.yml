@@ -119,8 +119,8 @@ fr:
     yearly_fee: Coût annuel
     max: max
   screenshots:
+    analytics: Statistiques dans l'espace d'administration
     dashboard: Tableau de bord de CSA Admin
-    member: Fiche membre dans l'espace d'administration
     memberships: Liste des abonnements dans l'espace d'administration
   site:
     description: Application web en code ouvert pour gérer efficacement votre ACP (Agriculture Contractuelle de Proximité). Explorez la démo, ou parlons-en.

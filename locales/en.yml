@@ -119,8 +119,8 @@ en:
     yearly_fee: Yearly cost
     max: max
   screenshots:
+    analytics: Analytics in the CSA Admin back office
     dashboard: CSA Admin dashboard
-    member: Member page in the CSA Admin back office
     memberships: Memberships list in the CSA Admin back office
   site:
     description: A source-available web app to help you manage your CSA (Community Supported Agriculture) efficiently. Explore the demo, or let's talk.
