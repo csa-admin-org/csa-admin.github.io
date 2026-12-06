@@ -4,17 +4,22 @@
 # Requires:
 #   - agent-browser
 #   - cwebp
-#   - puma-dev demo admin hosts (.test)
-#   - AUTO_SIGN_IN_ADMIN_EMAIL for admin auto sign-in
+#   - puma-dev demo admin/members hosts (.test), or HOST_SCHEME/HOST_SUFFIX override
+#   - AUTO_SIGN_IN_ADMIN_EMAIL for local admin & demo member auto sign-in
 #
-# Usage: bin/screenshots
+# Usage: bin/screenshots [all|admin|members]
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$ROOT/source/images/screenshots"
 SESSION="csa-screenshots"
+SCOPE="${1:-all}"
+HOST_SCHEME="${HOST_SCHEME:-https}"
+HOST_SUFFIX="${HOST_SUFFIX:-test}"
 VIEWPORT_W=1440
 VIEWPORT_H=900
+MEMBER_VIEWPORT_W=1120
+MEMBER_VIEWPORT_H=800
 VIEWPORT_SCALE=2
 
 need() {
@@ -63,22 +68,32 @@ need agent-browser
 need cwebp
 
 mkdir -p "$OUT"
-browser set viewport "$VIEWPORT_W" "$VIEWPORT_H" "$VIEWPORT_SCALE"
 
-# tenant|locale|admin_host
+# tenant|locale|admin_prefix|members_prefix
 tenants=(
-  "demo-fr|fr|admin.acp-admin.test"
-  "demo-en|en|admin.csa-admin.test"
-  "demo-de|de|admin.solawi-admin.test"
+  "demo-fr|fr|admin.acp-admin|membres.acp-admin"
+  "demo-en|en|admin.csa-admin|members.csa-admin"
+  "demo-de|de|admin.solawi-admin|mitglieder.solawi-admin"
 )
 
 for row in "${tenants[@]}"; do
-  IFS="|" read -r tenant locale admin <<<"$row"
+  IFS="|" read -r tenant locale admin_prefix members_prefix <<<"$row"
+  admin="$HOST_SCHEME://$admin_prefix.$HOST_SUFFIX"
+  members="$HOST_SCHEME://$members_prefix.$HOST_SUFFIX"
   echo "== $locale ($tenant)"
 
-  capture "https://$admin/?welcome=false" "$OUT/$locale-dashboard.webp" "/"
-  capture "https://$admin/analytics/activities#demanded-accepted" "$OUT/$locale-analytics.webp" "/analytics/activities" 36
-  capture "https://$admin/memberships" "$OUT/$locale-memberships.webp" "/memberships"
+  if [ "$SCOPE" = "all" ] || [ "$SCOPE" = "admin" ]; then
+    browser set viewport "$VIEWPORT_W" "$VIEWPORT_H" "$VIEWPORT_SCALE"
+    capture "$admin/?welcome=false" "$OUT/$locale-dashboard.webp" "/"
+    capture "$admin/analytics/activities#demanded-accepted" "$OUT/$locale-analytics.webp" "/analytics/activities" 36
+    capture "$admin/memberships" "$OUT/$locale-memberships.webp" "/memberships"
+  fi
+
+  if [ "$SCOPE" = "all" ] || [ "$SCOPE" = "members" ]; then
+    browser set viewport "$MEMBER_VIEWPORT_W" "$MEMBER_VIEWPORT_H" "$VIEWPORT_SCALE"
+    capture "$members/deliveries" "$OUT/$locale-member-deliveries.webp" "/deliveries"
+    capture "$members/new" "$OUT/$locale-member-registration.webp" "/new"
+  fi
 done
 
 browser close

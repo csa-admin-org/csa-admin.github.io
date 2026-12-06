@@ -42,7 +42,7 @@ Livereload is on. Locale switches in development are host-relative (`/`, `/acp/`
 
 ## Screenshots
 
-Hero mosaic images live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships}.webp`). Recapture them against the local demo admin hosts (puma-dev, not `localhost:3000`):
+Hero mosaic and member-area images live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships,member-deliveries,member-registration}.webp`). Recapture them against the local demo hosts (puma-dev, not `localhost:3000`):
 
 ```sh
 bin/screenshots
@@ -50,13 +50,13 @@ bin/screenshots
 
 Needs `agent-browser`, `cwebp`, and `AUTO_SIGN_IN_ADMIN_EMAIL` on:
 
-| Locale | Admin |
-| --- | --- |
-| FR | `https://admin.acp-admin.test` |
-| EN | `https://admin.csa-admin.test` |
-| DE | `https://admin.solawi-admin.test` |
+| Locale | Admin | Members |
+| --- | --- | --- |
+| FR | `https://admin.acp-admin.test` | `https://membres.acp-admin.test` |
+| EN | `https://admin.csa-admin.test` | `https://members.csa-admin.test` |
+| DE | `https://admin.solawi-admin.test` | `https://mitglieder.solawi-admin.test` |
 
-Each shot is 1440×900 at 2×, encoded as WebP quality 80. Dashboard uses `?welcome=false` so the demo welcome pane stays out of the mosaic.
+Admin shots are 1440×900 at 2×, member-area shots 1120×800 at 2×, encoded as WebP quality 80. Dashboard uses `?welcome=false` so the demo welcome pane stays out of the mosaic. Pass `HOST_SCHEME=http HOST_SUFFIX=localhost:<port>` to capture against a worktree server, or `bin/screenshots members` for the member area only.
 
 ## Build and publish
 

@@ -21,7 +21,7 @@ en:
       description: Track how your CSA evolves from one year to the next. Follow <strong>memberships, renewals, and billing</strong>, plus absences, participation, and shop orders, right from your live data.
       title: Analytics
     basket_content:
-      description: Efficiently distribute your harvests among all your subscribers based on basket size and price. Track how your <strong>basket value</strong> and vegetable mix evolve throughout the year.
+      description: Efficiently distribute your harvests among all your members based on basket size and price. Track how your <strong>basket value</strong> and vegetable mix evolve throughout the year.
       title: Basket Content and Value
     billing:
       description: Create and send <strong>QR invoices</strong> with reference numbers by email, receive <strong>daily payment statements</strong> in your bank account (EBICS), support <strong>SEPA Direct Debit</strong>, and send reminders automatically.
@@ -47,10 +47,10 @@ en:
       description: Offer percentage or fixed <strong>price reductions</strong> on memberships, with an optional budget limit. Share single-use or unlimited promotions with a link and QR code on flyers or gift cards.
       title: Price Reductions and Promotions
     renewal:
-      description: Is it the end of the year? With one click, quickly send a renewal request to all your subscribers. A <strong>renewal form</strong> and optional <strong>bidding round</strong> are available on their member account.
+      description: Is it the end of the year? With one click, quickly send a renewal request to all your members. A <strong>renewal form</strong> and optional <strong>bidding round</strong> are available on their member account.
       title: Simplified Renewal
     shop:
-      description: Offer your subscribers <strong>additional products</strong> to enhance their basket with each delivery. An online shop is available on their member account. Stock management included!
+      description: Offer your members <strong>additional products</strong> to enhance their basket with each delivery. An online shop is available on their member account. Stock management included!
       title: Online Shop
     subtitle: "CSA Admin is built for the specific needs of <span class='whitespace-nowrap'><strong class='text-logo-green'>C</strong>ommunity <strong class='text-logo-green'>S</strong>upported <strong class='text-logo-green'>A</strong>griculture</span>."
     subtitle2: "Each CSA is unique, so some modules are optional, at your convenience. Other needs? Just ask!"
@@ -68,6 +68,7 @@ en:
       - data
       - self_host
       - billing
+      - timing
       - start
     website:
       question: Does this replace our website?
@@ -86,6 +87,9 @@ en:
     billing:
       question: How do members pay?
       answer: QR invoices with reference numbers, automatic payment matching (EBICS or a manual import), reminder emails, and SEPA Direct Debit.
+    timing:
+      question: When is the best time to switch?
+      answer: Any time works, though the smoothest is before your renewal or a new season (the end of the year is ideal, when there's more time for office work). I import your existing members and memberships at setup, included at no extra fee. You can then run next year's renewals directly in CSA Admin.
     start:
       question: How do I start?
       demo: the demo
@@ -97,6 +101,15 @@ en:
     features: Features
     pricing: Pricing
   logo_alt: "CSA Admin Logo"
+  member_account:
+    title: Registration and member account
+    intro: New members sign up themselves through your online registration form, then manage their own membership from any device, saving your team hours of admin.
+    items:
+      absences: Check upcoming deliveries and report absences
+      renewal: Renew their membership for the next season
+      shop: Order extra products from the online shop
+      participation: Sign up for activities and track their participation
+      billing: View invoices, payment history, and personal details
   org_name: "CSA"
   org_name_definition: "Community Supported Agriculture"
   organizations:
@@ -121,6 +134,8 @@ en:
   screenshots:
     analytics: Analytics in the CSA Admin back office
     dashboard: CSA Admin dashboard
+    member_deliveries: Upcoming deliveries in the CSA Admin member account
+    member_registration: Online registration form in CSA Admin
     memberships: Memberships list in the CSA Admin back office
   site:
     description: A source-available web app to help you manage your CSA (Community Supported Agriculture) efficiently. Explore the demo, or let's talk.

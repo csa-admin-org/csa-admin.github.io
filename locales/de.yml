@@ -47,10 +47,10 @@ de:
       description: Biete prozentuale oder feste <strong>Preisreduktionen</strong> auf Abonnements, optional mit Budgetgrenze. Teile einmalige oder unbegrenzte Aktionen per Link und QR-Code auf Flyern oder Geschenkgutscheinen.
       title: Preisreduktionen und Aktionen
     renewal:
-      description: Sende mit einem Klick eine <strong>Verlängerungsanfrage</strong> an alle Abonnenten. Eine <strong>Beitragsrunde</strong> ermöglicht danach solidarische Preisgestaltung.
+      description: Sende mit einem Klick eine <strong>Verlängerungsanfrage</strong> an alle Mitglieder. Eine <strong>Beitragsrunde</strong> ermöglicht danach solidarische Preisgestaltung.
       title: Vereinfachte Verlängerung
     shop:
-      description: Erweitere dein Angebot! Im integrierten <strong>Hofladen</strong> können Abonnenten zusätzliche Produkte bestellen, inklusive Bestandsverwaltung.
+      description: Erweitere dein Angebot! Im integrierten <strong>Hofladen</strong> können Mitglieder zusätzliche Produkte bestellen, inklusive Bestandsverwaltung.
       title: Hofladen
     subtitle: "CSA Admin bietet dir eine breite Palette von Funktionen, die speziell für die Bedürfnisse der <span class='whitespace-nowrap'><strong class='text-logo-green'>So</strong>lidarischen <strong class='text-logo-green'>La</strong>nd<strong class='text-logo-green'>wi</strong>rtschaft</span> ausgerichtet wurden."
     subtitle2: "Jede Solawi ist einzigartig, daher sind einige Module optional, ganz nach deinem Bedarf. Weitere Bedürfnisse? Einfach fragen!"
@@ -68,6 +68,7 @@ de:
       - data
       - self_host
       - sepa
+      - timing
       - start
     website:
       question: Ersetzt das unsere Website?
@@ -86,6 +87,9 @@ de:
     sepa:
       question: Funktioniert SEPA in Deutschland?
       answer: Ja. GiroCode-QR, SEPA-Lastschrift, automatischer Zahlungsabgleich (via EBICS oder manueller Import) und Mahnungen per E-Mail.
+    timing:
+      question: Wann ist der beste Zeitpunkt für den Wechsel?
+      answer: Jeder Zeitpunkt ist möglich, am einfachsten ist es aber vor der Verlängerung oder zum Start einer neuen Saison (das Jahresende ist ideal, wenn mehr Zeit für Büroarbeit bleibt). Ich importiere deine bestehenden Mitglieder und Abonnements bei der Einrichtung, ohne Aufpreis. Die Verlängerungen für das nächste Jahr kannst du dann direkt in CSA Admin durchführen.
     start:
       question: Wie fange ich an?
       demo: die Demo
@@ -97,6 +101,15 @@ de:
     features: Funktionen
     pricing: Preis
   logo_alt: "CSA Admin Logo"
+  member_account:
+    title: Anmeldung und Mitgliederbereich
+    intro: "Neue Mitglieder melden sich selbst über dein Online-Anmeldeformular an und verwalten ihr Abonnement danach selbstständig von jedem Gerät aus: eine grosse Zeitersparnis für den Hof."
+    items:
+      absences: Kommende Lieferungen einsehen und Abwesenheiten melden
+      renewal: Das Abonnement verlängern oder an der Beitragsrunde teilnehmen
+      shop: Zusätzliche Produkte im Hofladen bestellen
+      participation: Sich für Einsätze anmelden und Beteiligungen verfolgen
+      billing: Rechnungen, Zahlungsverlauf und eigene Daten einsehen
   org_name: "Solawi"
   org_name_definition: "Solidarische Landwirtschaft"
   organizations:
@@ -121,6 +134,8 @@ de:
   screenshots:
     analytics: Statistiken in der Verwaltung
     dashboard: Dashboard in der Verwaltung
+    member_deliveries: Kommende Lieferungen im Mitgliederbereich von CSA Admin
+    member_registration: Online-Anmeldeformular von CSA Admin
     memberships: Abonnementsliste in der Verwaltung
   site:
     description: Quelloffene Webanwendung zur effizienten Verwaltung deiner Solawi (Solidarische Landwirtschaft). Entdecke die Demo, oder lass uns sprechen.

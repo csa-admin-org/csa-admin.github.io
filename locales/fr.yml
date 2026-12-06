@@ -21,7 +21,7 @@ fr:
       description: Suivez l'évolution de votre ACP d'une année à l'autre. Consultez <strong>abonnements, renouvellements et facturation</strong>, ainsi qu'absences, participations et commandes d'épicerie, directement depuis vos données.
       title: Statistiques
     basket_content:
-      description: Répartissez efficacement vos récoltes entre tous vos abonné·e·s, en fonction de la taille/prix des paniers. Suivez l'évolution de la <strong>valeur de vos paniers</strong> et des légumes au cours de l'année.
+      description: Répartissez efficacement vos récoltes entre tous vos membres, en fonction de la taille/prix des paniers. Suivez l'évolution de la <strong>valeur de vos paniers</strong> et des légumes au cours de l'année.
       title: Contenu et valeur des paniers
     billing:
       description: Génération et envoi des <strong>factures QR</strong> avec numéro de référence par e-mail, <strong>relevé quotidien des paiements</strong> sur votre compte bancaire (EBICS), envoi des rappels, tout est automatisé!
@@ -47,10 +47,10 @@ fr:
       description: Offrez des <strong>réductions de prix</strong> fixes ou en pourcentage sur les abonnements, avec un budget plafonné si besoin. Partagez des promotions uniques ou illimitées par lien et QR code, sur prospectus ou bons cadeaux.
       title: Réductions de prix et promotions
     renewal:
-      description: C'est la fin de l'année? En un clic, envoyez rapidement une demande de renouvellement à tous vos abonné·e·s. Un <strong>formulaire de renouvellement</strong> et un <strong>tour d'engagement</strong> optionnel les attendent sur leur compte de membre.
+      description: C'est la fin de l'année? En un clic, envoyez rapidement une demande de renouvellement à tous vos membres. Un <strong>formulaire de renouvellement</strong> et un <strong>tour d'engagement</strong> optionnel les attendent sur leur compte de membre.
       title: Renouvellement simplifié
     shop:
-      description: Proposez à vos abonné·e·s des <strong>produits supplémentaires</strong> pour agrémenter leur panier à chaque livraison. Une épicerie en ligne est à leur disposition sur leur compte de membre. Gestion des stocks incluse!
+      description: Proposez à vos membres des <strong>produits supplémentaires</strong> pour agrémenter leur panier à chaque livraison. Une épicerie en ligne est à leur disposition sur leur compte de membre. Gestion des stocks incluse!
       title: Épicerie en ligne
     subtitle: CSA Admin vous offre un large éventail de fonctionnalités développées spécifiquement pour les besoins de <span class='whitespace-nowrap'>l'<strong class='text-logo-green'>A</strong>griculture <strong class='text-logo-green'>C</strong>ontractuelle de <strong class='text-logo-green'>P</strong>roximité</span>.
     subtitle2: Chaque ACP est unique, certains modules sont donc optionnels, à votre convenance. D'autres besoins? Il suffit de demander!
@@ -68,6 +68,7 @@ fr:
       - data
       - self_host
       - billing
+      - timing
       - start
     website:
       question: Faut-il un nouveau site web?
@@ -86,6 +87,9 @@ fr:
     billing:
       question: Comment paient les membres?
       answer: Factures QR avec numéro de référence, rapprochement automatique des paiements (via EBICS ou importation manuelle) et emails de rappels.
+    timing:
+      question: Quel est le meilleur moment pour passer à CSA Admin?
+      answer: Tout moment convient, mais le plus simple reste avant vos renouvellements ou le début d'une nouvelle saison (la fin de l'année est idéale, quand on a plus de temps pour le travail de bureau). J'importe vos membres et abonnements existants lors de la mise en place, sans frais supplémentaires. Vous pouvez ensuite lancer les renouvellements de l'année suivante directement dans CSA Admin.
     start:
       question: Comment commencer?
       demo: la démo
@@ -97,6 +101,15 @@ fr:
     features: Fonctionnalités
     pricing: Prix
   logo_alt: Logo de CSA Admin
+  member_account:
+    title: Inscription et espace membres
+    intro: "Les nouveaux membres s'inscrivent eux-mêmes via votre formulaire d'inscription en ligne, puis gèrent leur abonnement en toute autonomie depuis n'importe quel appareil: un vrai gain de temps pour votre équipe."
+    items:
+      absences: Consulter les prochaines livraisons et annoncer ses absences
+      renewal: Renouveler son abonnement pour la saison suivante
+      shop: Commander des produits supplémentaires à l'épicerie en ligne
+      participation: S'inscrire aux activités et suivre ses participations
+      billing: Accéder à ses factures, son historique de paiements et ses coordonnées
   org_name: ACP
   org_name_definition: Agriculture Contractuelle de Proximité
   organizations:
@@ -121,6 +134,8 @@ fr:
   screenshots:
     analytics: Statistiques dans l'espace d'administration
     dashboard: Tableau de bord de CSA Admin
+    member_deliveries: Prochaines livraisons dans l'espace membres de CSA Admin
+    member_registration: Formulaire d'inscription en ligne de CSA Admin
     memberships: Liste des abonnements dans l'espace d'administration
   site:
     description: Application web en code ouvert pour gérer efficacement votre ACP (Agriculture Contractuelle de Proximité). Explorez la démo, ou parlons-en.
