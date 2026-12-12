@@ -64,6 +64,15 @@ capture() {
   encode_webp "$png"
 }
 
+# /new redirects signed-in members to their home page. Deliveries is captured
+# while auto-signed-in, so sign out before the public registration shot.
+logout_member() {
+  echo "  logout"
+  browser scrollintoview "form.member-logout-form button"
+  browser click "form.member-logout-form button"
+  browser wait --url "**/login"
+}
+
 need agent-browser
 need cwebp
 
@@ -91,8 +100,10 @@ for row in "${tenants[@]}"; do
 
   if [ "$SCOPE" = "all" ] || [ "$SCOPE" = "members" ]; then
     browser set viewport "$MEMBER_VIEWPORT_W" "$MEMBER_VIEWPORT_H" "$VIEWPORT_SCALE"
-    capture "$members/deliveries" "$OUT/$locale-member-deliveries.webp" "/deliveries"
-    capture "$members/new" "$OUT/$locale-member-registration.webp" "/new"
+    # screenshot=true uses the bundled logo instead of the stamped demo mark.
+    capture "$members/deliveries?screenshot=true" "$OUT/$locale-member-deliveries.webp" "/deliveries"
+    logout_member
+    capture "$members/new?screenshot=true" "$OUT/$locale-member-registration.webp" "/new"
   fi
 done
 
