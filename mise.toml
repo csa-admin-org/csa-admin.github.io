@@ -1,0 +1,13 @@
+min_version = { hard = "2026.9.9" }
+
+[tools]
+ruby = "4.0.10"
+osv-scanner = "latest"
+
+[tasks.upgrade]
+description = "Upgrade toolchain and dependencies"
+run = "bin/upgrade"
+
+[tasks.ci]
+description = "Build the site"
+run = "bundle exec middleman build"
