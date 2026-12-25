@@ -1,8 +1,15 @@
 min_version = { hard = "2026.12.17" }
 
+[settings]
+experimental = true
+
 [tools]
 ruby = "4.0.10"
 osv-scanner = "latest"
+
+[deps.bundler]
+auto = true
+skip_if = "bundle check --dry-run"
 
 # pitchfork serves this at https://csa-admin-site.<proxy tld> (https://<tree>.csa-admin-site.<proxy tld> in a worktree).
 # Opening it starts the server; it stops when idle.
