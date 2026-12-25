@@ -32,7 +32,7 @@ Tailwind is invoked by Middleman’s `external_pipeline` (`tailwindcss-ruby`). Y
 bundle exec middleman server
 ```
 
-Defaults to [http://localhost:4567](http://localhost:4567). Bind to the LAN if you want another device on the page:
+Defaults to [http://localhost:4567](http://localhost:4567). With mise's dev proxy, just open <https://csa-admin-site.dev.thibaud.gg>. Bind to the LAN if you want another device on the page:
 
 ```sh
 bundle exec middleman server --bind-address 0.0.0.0
@@ -42,7 +42,7 @@ Livereload is on. Locale switches in development are host-relative (`/`, `/acp/`
 
 ## Screenshots
 
-Hero mosaic and member-area images live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships,member-deliveries,member-registration}.webp`). Recapture them against the local demo hosts (puma-dev, not `localhost:3000`):
+Hero mosaic and member-area images live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships,member-deliveries,member-registration}.webp`). Recapture them against the local demo hosts (mise's dev proxy):
 
 ```sh
 bin/screenshots
@@ -52,11 +52,11 @@ Needs `agent-browser`, `cwebp`, and `AUTO_SIGN_IN_ADMIN_EMAIL` on:
 
 | Locale | Admin | Members |
 | --- | --- | --- |
-| FR | `https://admin.acp-admin.test` | `https://membres.acp-admin.test` |
-| EN | `https://admin.csa-admin.test` | `https://members.csa-admin.test` |
-| DE | `https://admin.solawi-admin.test` | `https://mitglieder.solawi-admin.test` |
+| FR | `https://admin.acp-admin.csa-admin.dev.thibaud.gg` | `https://membres.acp-admin.csa-admin.dev.thibaud.gg` |
+| EN | `https://admin.csa-admin.csa-admin.dev.thibaud.gg` | `https://members.csa-admin.csa-admin.dev.thibaud.gg` |
+| DE | `https://admin.solawi-admin.csa-admin.dev.thibaud.gg` | `https://mitglieder.solawi-admin.csa-admin.dev.thibaud.gg` |
 
-Admin shots are 1440×900 at 2×, member-area shots 1120×800 at 2×, encoded as WebP quality 80. Dashboard uses `?welcome=false` so the demo welcome pane stays out of the mosaic. Pass `HOST_SCHEME=http HOST_SUFFIX=localhost:<port>` to capture against a worktree server, or `bin/screenshots members` for the member area only.
+Admin shots are 1440×900 at 2×, member-area shots 1120×800 at 2×, encoded as WebP quality 80. Dashboard uses `?welcome=false` so the demo welcome pane stays out of the mosaic. Pass `HOST_SUFFIX=<tree>.csa-admin.dev.thibaud.gg` to capture against a worktree server, or `bin/screenshots members` for the member area only.
 
 ## Build and publish
 

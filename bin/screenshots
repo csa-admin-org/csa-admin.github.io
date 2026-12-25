@@ -4,7 +4,7 @@
 # Requires:
 #   - agent-browser
 #   - cwebp
-#   - puma-dev demo admin/members hosts (.test), or HOST_SCHEME/HOST_SUFFIX override
+#   - csa-admin demo hosts on mise's dev proxy, or HOST_SCHEME/HOST_SUFFIX override
 #   - AUTO_SIGN_IN_ADMIN_EMAIL for local admin & demo member auto sign-in
 #
 # Usage: bin/screenshots [all|admin|members]
@@ -15,7 +15,7 @@ OUT="$ROOT/source/images/screenshots"
 SESSION="csa-screenshots"
 SCOPE="${1:-all}"
 HOST_SCHEME="${HOST_SCHEME:-https}"
-HOST_SUFFIX="${HOST_SUFFIX:-test}"
+HOST_SUFFIX="${HOST_SUFFIX:-csa-admin.dev.thibaud.gg}"
 VIEWPORT_W=1440
 VIEWPORT_H=900
 MEMBER_VIEWPORT_W=1120
