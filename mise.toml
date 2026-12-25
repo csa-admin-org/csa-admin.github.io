@@ -4,7 +4,7 @@ min_version = { hard = "2026.12.17" }
 ruby = "4.0.10"
 osv-scanner = "latest"
 
-# https://csa-admin-site.dev.thibaud.gg, or https://<tree>.csa-admin-site.dev.thibaud.gg in a worktree.
+# pitchfork serves this at https://csa-admin-site.<proxy tld> (https://<tree>.csa-admin-site.<proxy tld> in a worktree).
 # Opening it starts the server; it stops when idle.
 [daemons_settings]
 namespace = "csa-admin-site"

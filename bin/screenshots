@@ -4,7 +4,8 @@
 # Requires:
 #   - agent-browser
 #   - cwebp
-#   - csa-admin demo hosts on mise's dev proxy, or HOST_SCHEME/HOST_SUFFIX override
+#   - HOST_SUFFIX: local csa-admin host suffix, e.g. csa-admin.localhost behind
+#     pitchfork's dev proxy (HOST_SCHEME=http and a port for plain bin/dev)
 #   - AUTO_SIGN_IN_ADMIN_EMAIL for local admin & demo member auto sign-in
 #
 # Usage: bin/screenshots [all|admin|members]
@@ -15,7 +16,7 @@ OUT="$ROOT/source/images/screenshots"
 SESSION="csa-screenshots"
 SCOPE="${1:-all}"
 HOST_SCHEME="${HOST_SCHEME:-https}"
-HOST_SUFFIX="${HOST_SUFFIX:-csa-admin.dev.thibaud.gg}"
+: "${HOST_SUFFIX:?set HOST_SUFFIX to the local csa-admin host suffix, e.g. csa-admin.localhost}"
 VIEWPORT_W=1440
 VIEWPORT_H=900
 MEMBER_VIEWPORT_W=1120
