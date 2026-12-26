@@ -38,7 +38,7 @@ Defaults to [http://localhost:4567](http://localhost:4567). With pitchfork's dev
 bundle exec middleman server --bind-address 0.0.0.0
 ```
 
-Livereload is on. Locale switches in development are host-relative (`/`, `/acp/`, `/solawi/`) so Middleman i18n does not rewrite `/solawi/` back onto the current locale.
+Locale switches in development are host-relative (`/`, `/acp/`, `/solawi/`) so Middleman i18n does not rewrite `/solawi/` back onto the current locale.
 
 ## Screenshots
 

@@ -4,7 +4,7 @@ min_version = { hard = "2026.12.17" }
 experimental = true
 
 [tools]
-ruby = "4.0.10"
+ruby = "4.1.0"
 osv-scanner = "latest"
 
 [deps.bundler]
