@@ -7,4 +7,3 @@ gem 'middleman', '~> 4.6'
 
 gem 'middleman-inline_svg'
 gem 'middleman-robots'
-gem 'tailwindcss-ruby'

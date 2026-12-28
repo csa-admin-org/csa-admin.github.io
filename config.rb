@@ -4,12 +4,6 @@ Dir['./*/*.rb'].each { |file| load file }
 # https://middlemanapp.com/advanced/configuration/#environment-specific-settings
 set :url_root, @app.data.site.host
 
-activate :external_pipeline,
-         name: :tailwindcss,
-         command: build? ? 'tailwindcss -i source/stylesheets/tailwind.css -o source/stylesheets/site.css --minify' : 'tailwindcss -i source/stylesheets/tailwind.css -o source/stylesheets/site.css --watch --minify',
-         source: 'source',
-         latency: 1
-
 activate :i18n,
          mount_at_root: :en,
          lang_map: { fr: :acp, de: :solawi }

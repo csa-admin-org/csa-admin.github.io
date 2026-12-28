@@ -45,7 +45,6 @@ capture() {
   local url="$1"
   local dest="$2"
   local expect="$3"
-  local offset="${4:-0}"
   local png="${dest%.webp}.png"
 
   echo "  $url"
@@ -57,10 +56,6 @@ capture() {
   fi
   # Fonts / AAUI / Chart.js paint after network idle.
   browser wait 800
-  if [ "$offset" != "0" ]; then
-    browser eval "window.scrollBy(0, $offset)"
-    browser wait 200
-  fi
   browser screenshot "$png"
   encode_webp "$png"
 }
@@ -95,7 +90,7 @@ for row in "${tenants[@]}"; do
   if [ "$SCOPE" = "all" ] || [ "$SCOPE" = "admin" ]; then
     browser set viewport "$VIEWPORT_W" "$VIEWPORT_H" "$VIEWPORT_SCALE"
     capture "$admin/?welcome=false" "$OUT/$locale-dashboard.webp" "/"
-    capture "$admin/analytics/activities#demanded-accepted" "$OUT/$locale-analytics.webp" "/analytics/activities" 36
+    capture "$admin/analytics/activities" "$OUT/$locale-analytics.webp" "/analytics/activities"
     capture "$admin/memberships" "$OUT/$locale-memberships.webp" "/memberships"
   fi
 

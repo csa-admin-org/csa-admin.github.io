@@ -1,12 +1,15 @@
-<div id="faq" class="section-anchor">
-  <h2 class="section-heading">
-    <%= t("faq.title") %>
-  </h2>
-  <div class="section-body mt-10 mx-auto max-w-3xl">
+<section id="faq" class="section split">
+  <header class="section__head">
+    <h2 class="section__title">
+      <%= t("faq.title") %>
+    </h2>
+  </header>
+
+  <div class="section__body">
     <% faq_keys.each do |key| %>
       <details class="faq-item">
         <summary>
-          <%= inline_svg "chevron-right.svg", class: "faq-chevron" %>
+          <%= inline_svg "chevron-right.svg", class: "faq-chevron", aria_hidden: true %>
           <%= t("faq.#{key}.question") %>
         </summary>
         <p>
@@ -23,4 +26,4 @@
       </details>
     <% end %>
   </div>
-</div>
+</section>

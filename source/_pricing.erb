@@ -1,45 +1,49 @@
-<div id="pricing" class="section-anchor">
-  <h2 class="section-heading">
-    <%= t("pricing.title") %>
-  </h2>
-  <div class="section-body">
-    <p class="text-center text-8xl font-semibold text-logo-green !mt-6">
-      1<span class="text-6xl font-semibold">%</span>
+<section id="pricing" class="section split">
+  <header class="section__head">
+    <h2 class="section__title">
+      <%= t("pricing.title") %>
+    </h2>
+    <p class="rate">
+      <span class="rate__value">1<span class="rate__unit">%</span></span>
+      <span class="rate__note"><%= t("pricing.subtitle") %></span>
     </p>
-    <p class="text-center text-sm text-pretty text-gray-600 -mt-2">
-      <%= t("pricing.subtitle") %>
-    </p>
-    <div class="mt-10 flex justify-center">
-      <ul class="space-y-2 text-lg text-gray-700">
-        <li class="pricing-check"><span><%= t("pricing.features_included") %></span></li>
-        <li class="pricing-check"><span><%= t("pricing.emails") %></span></li>
-        <li class="pricing-check"><span><%= t("pricing.support") %></span></li>
-        <li class="pricing-check"><span><%= t("pricing.hosting") %></span></li>
-        <li class="pricing-check"><span><%= t("pricing.security") %></span></li>
-        <li class="pricing-check"><span><%= t("pricing.opencode") %></span></li>
-      </ul>
+  </header>
+
+  <div class="section__body">
+    <ul class="checklist">
+      <li><%= t("pricing.features_included") %></li>
+      <li><%= t("pricing.emails") %></li>
+      <li><%= t("pricing.support") %></li>
+      <li><%= t("pricing.hosting") %></li>
+      <li><%= t("pricing.security") %></li>
+      <li><%= t("pricing.opencode") %></li>
+    </ul>
+
+    <table class="fee-table">
+      <caption><%= t("pricing.examples_title") %></caption>
+      <thead>
+        <tr>
+          <th scope="col"><%= t("pricing.invoiced") %></th>
+          <th scope="col"><%= t("pricing.yearly_fee") %></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% [
+          { invoiced: 50_000, fee: 500 },
+          { invoiced: 150_000, fee: 1_500 },
+          { invoiced: 240_000, fee: 2_400, or_more: true, cap: true }
+        ].each do |row| %>
+          <tr>
+            <td><%= format_number(row[:invoiced]) %><% if row[:or_more] %><span class="fee-table__plus">+</span><% end %><span class="fee-table__unit">CHF/EUR</span></td>
+            <td><% if row[:cap] %><span class="fee-table__qualifier"><%= t("pricing.max") %></span> <% end %><%= format_number(row[:fee]) %><span class="fee-table__unit">CHF/EUR</span></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+
+    <div class="pricing-notes">
+      <p><%= t("pricing.description") %></p>
+      <p><strong><%= t("pricing.description_bold") %></strong></p>
     </div>
-    <p class="mt-12 text-center text-xl font-semibold text-gray-800"><%= t("pricing.examples_title") %></p>
-    <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
-      <% [
-        { invoiced: 50_000, fee: 500 },
-        { invoiced: 150_000, fee: 1_500 },
-        { invoiced: 240_000, fee: 2_400, or_more: true, cap: true }
-      ].each do |row| %>
-        <div class="rounded-xl bg-green-50 px-4 py-4 text-center">
-          <p class="!mt-0 text-xs text-gray-500"><%= t("pricing.invoiced") %></p>
-          <p class="!mt-1 text-xl font-semibold tabular-nums text-gray-800">
-            <%= format_number(row[:invoiced]) %><% if row[:or_more] %><span class="align-middle text-base font-semibold text-gray-400">+</span><% end %><span class="ml-1 text-sm font-semibold text-gray-400">CHF/EUR</span>
-          </p>
-          <div class="mx-auto my-3 h-px w-8 bg-green-200"></div>
-          <p class="!mt-0 text-xs text-gray-500"><%= t("pricing.yearly_fee") %></p>
-          <p class="!mt-1 text-3xl font-semibold tabular-nums text-logo-green">
-            <% if row[:cap] %><span class="text-sm font-semibold"><%= t("pricing.max") %></span> <% end %><%= format_number(row[:fee]) %><span class="ml-1 text-sm font-semibold text-gray-400">CHF/EUR</span>
-          </p>
-        </div>
-      <% end %>
-    </div>
-    <p class="mt-10 text-center text-pretty text-lg text-gray-600"><%= t("pricing.description") %></p>
-    <p class="mt-1.5 text-center text-pretty text-lg text-gray-600 font-semibold"><%= t("pricing.description_bold") %></p>
   </div>
-</div>
+</section>

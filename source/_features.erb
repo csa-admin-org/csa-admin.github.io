@@ -1,11 +1,14 @@
-<h2 id="features" class="section-anchor section-heading">
-  <%= t("features.title") %>
-</h2>
-<p class="section-subtitle">
-  <%= t("features.subtitle") %>
-</p>
+<section id="features" class="section split">
+  <header class="section__head">
+    <h2 class="section__title">
+      <%= t("features.title") %>
+    </h2>
+    <p class="section__intro">
+      <%= t("features.subtitle") %>
+    </p>
+  </header>
 
-<div class="mt-10 md:grid md:grid-cols-3 md:gap-6">
+  <div class="section__body feature-grid">
   <%= partial 'feature', locals: { \
       logo: 'users', \
       title: t('features.memberships.title'), \
@@ -39,47 +42,57 @@
         license_link: link_to(t('features.opencode.license'), 'https://osaasy.dev') \
       ) \
     } %>
-</div>
+  </div>
+</section>
 
 <%= partial 'member_account' %>
 
-<h3 class="mt-28 md:mt-32 section-heading">
-  <%= t("features.title2") %>
-</h3>
-<p class="section-subtitle">
-  <%= t("features.subtitle2") %>
-</p>
+<section class="section section--sub split">
+  <header class="section__head">
+    <h3 class="section__title">
+      <%= t("features.title2") %>
+    </h3>
+    <p class="section__intro">
+      <%= t("features.subtitle2") %>
+    </p>
+  </header>
 
-<div class="mt-10 md:grid md:grid-cols-3 md:gap-4 lg:gap-6">
+  <div class="section__body feature-grid">
   <%= partial 'feature', locals: { \
       logo: 'shopping-basket', \
       title: t('features.shop.title'), \
-      description: t('features.shop.description') \
+      description: t('features.shop.description'), \
+      heading: :h4 \
     } %>
   <%= partial 'feature', locals: { \
       logo: 'shopping-bag', \
       title: t('features.basket_content.title'), \
-      description: t('features.basket_content.description') \
+      description: t('features.basket_content.description'), \
+      heading: :h4 \
     } %>
   <%= partial 'feature', locals: { \
       logo: 'handshake', \
-      logo_class: 'translate-y-0.5', \
       title: t('features.activity.title'), \
-      description: t('features.activity.description') \
+      description: t('features.activity.description'), \
+      heading: :h4 \
     } %>
   <%= partial 'feature', locals: { \
       logo: 'ticket-percent', \
       title: t('features.price_reductions.title'), \
-      description: t('features.price_reductions.description') \
+      description: t('features.price_reductions.description'), \
+      heading: :h4 \
     } %>
   <%= partial 'feature', locals: { \
       logo: 'map', \
       title: t('features.maps.title'), \
-      description: t('features.maps.description') \
+      description: t('features.maps.description'), \
+      heading: :h4 \
     } %>
   <%= partial 'feature', locals: { \
       logo: 'chart-no-axes-combined', \
       title: t('features.analytics.title'), \
-      description: t('features.analytics.description') \
+      description: t('features.analytics.description'), \
+      heading: :h4 \
     } %>
-</div>
+  </div>
+</section>

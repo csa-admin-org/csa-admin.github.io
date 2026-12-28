@@ -1,37 +1,23 @@
-<header class="my-6 md:my-12 flex flex-wrap lg:flex-nowrap justify-between">
-  <div class="flex items-center grow w-full lg:w-fit justify-center lg:justify-start">
-    <%= inline_svg 'logo.svg', class: 'fill-current w-10 h-10 md:w-12 md:h-12', alt: t("logo_alt") %>
-    <nav class="text-logo-green ml-3 font-bold text-2xl tracking-tight flex items-center">
-      <span>
-        <%= locale_link_to "CSA", "/", class: "font-bold #{"no-underline" unless I18n.locale == :en} decoration-2 hover:underline" %>
-      </span>
-      <span class="font-extralight text-base px-1 md:px-2">
-        /
-      </span>
-      <span>
-        <%= locale_link_to "ACP", "/acp", class: "font-bold #{"no-underline" unless I18n.locale == :fr} decoration-2 hover:underline" %>
-      </span>
-      <span class="font-extralight text-base px-1 md:px-2">
-        /
-      </span>
-      <span>
-        <%= locale_link_to "Solawi", "/solawi", class: "font-bold #{"no-underline" unless I18n.locale == :de} decoration-2 hover:underline" %>
-      </span>
-      <span class="ml-3">
-        Admin
-      </span>
+<header class="site-header">
+  <div class="brand">
+    <%= inline_svg 'logo.svg', class: 'brand__logo', aria_hidden: true %>
+    <nav class="brand__name" aria-label="<%= t('header.languages_nav') %>">
+      <%= locale_link_to "CSA", "/", class: "brand__locale#{" is-current" if I18n.locale == :en}", "aria-current": ("page" if I18n.locale == :en) %>
+      <span class="brand__sep" aria-hidden="true">/</span>
+      <%= locale_link_to "ACP", "/acp", class: "brand__locale#{" is-current" if I18n.locale == :fr}", "aria-current": ("page" if I18n.locale == :fr) %>
+      <span class="brand__sep" aria-hidden="true">/</span>
+      <%= locale_link_to "Solawi", "/solawi", class: "brand__locale#{" is-current" if I18n.locale == :de}", "aria-current": ("page" if I18n.locale == :de) %>
+      <span class="brand__suffix">Admin</span>
     </nav>
   </div>
 
-  <div class="flex items-center gap-4 w-full lg:text-base lg:w-fit mt-6 lg:mt-0 justify-center lg:justify-end">
-    <%= link_to t('header.features'), '#features', class: 'text-gray-800 text-lg font-medium whitespace-nowrap' %>
-    <%= link_to t('header.pricing'), '#pricing', class: 'text-gray-800 text-lg font-medium whitespace-nowrap' %>
-    <%= link_to t('header.demo'), '#contact', class: 'text-gray-800 text-lg font-medium whitespace-nowrap' %>
-    <%= link_to t('header.faq'), '#faq', class: 'text-gray-800 text-lg font-medium whitespace-nowrap hidden sm:inline' %>
-    <%= link_to t('header.about'), '#about', class: 'text-gray-800 text-lg font-medium whitespace-nowrap' %>
-  </div>
+  <nav class="site-nav" aria-label="<%= t('header.main_nav') %>">
+    <%= link_to t('header.features'), '#features' %>
+    <%= link_to t('header.pricing'), '#pricing' %>
+    <%= link_to t('header.demo'), '#contact' %>
+    <%= link_to t('header.faq'), '#faq', class: 'site-nav__optional' %>
+    <%= link_to t('header.about'), '#about' %>
+  </nav>
 
-  <div class="flex items-center gap-4 w-full lg:text-base lg:w-fit mt-6 lg:mt-0 lg:ml-16 justify-center lg:justify-end">
-    <%= link_to (inline_svg('mail.svg', class: 'w-6 h-6 lg:order-2 mr-2 lg:mr-0 lg:ml-2 mt-0.5', alt: t('email')) + content_tag(:strong, data.site.contact.email, class: 'font-semibold lg:order-1')).html_safe, data.site.contact.email_link, class: 'flex items-center no-underline text-gray-800', title: t('email') %>
-  </div>
+  <%= link_to (inline_svg('mail.svg', class: 'icon', aria_hidden: true) + content_tag(:strong, data.site.contact.email)).html_safe, data.site.contact.email_link, class: 'site-email', title: t('email') %>
 </header>

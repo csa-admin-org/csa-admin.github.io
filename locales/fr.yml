@@ -52,7 +52,7 @@ fr:
     shop:
       description: Proposez à vos membres des <strong>produits supplémentaires</strong> pour agrémenter leur panier à chaque livraison. Une épicerie en ligne est à leur disposition sur leur compte de membre. Gestion des stocks incluse!
       title: Épicerie en ligne
-    subtitle: CSA Admin vous offre un large éventail de fonctionnalités développées spécifiquement pour les besoins de <span class='whitespace-nowrap'>l'<strong class='text-logo-green'>A</strong>griculture <strong class='text-logo-green'>C</strong>ontractuelle de <strong class='text-logo-green'>P</strong>roximité</span>.
+    subtitle: CSA Admin vous offre un large éventail de fonctionnalités développées spécifiquement pour les besoins de l'<strong class='accent'>A</strong>griculture <strong class='accent'>C</strong>ontractuelle de <strong class='accent'>P</strong>roximité.
     subtitle2: Chaque ACP est unique, certains modules sont donc optionnels, à votre convenance. D'autres besoins? Il suffit de demander!
     title: Tout ce qu'il vous faut …
     title2: … et bien plus encore!
@@ -99,8 +99,15 @@ fr:
     demo: Démo
     faq: FAQ
     features: Fonctionnalités
+    languages_nav: Langues
+    main_nav: Principale
     pricing: Prix
-  logo_alt: Logo de CSA Admin
+  lightbox:
+    label: "Captures d'écran"
+    open: "Agrandir : %{title}"
+    close: Fermer
+    previous: Capture précédente
+    next: Capture suivante
   member_account:
     title: Inscription et espace membres
     intro: "Les nouveaux membres s'inscrivent eux-mêmes via votre formulaire d'inscription en ligne, puis gèrent leur abonnement en toute autonomie depuis n'importe quel appareil: un vrai gain de temps pour votre équipe."
@@ -115,7 +122,7 @@ fr:
   organizations:
     logo_alt: "Logo de %{name}"
     subtitle: Que vous soyez une association, une coopérative, une entreprise ou un particulier, CSA Admin s'adapte à vos besoins.
-    title: "Ces organisations utilisent <span class='whitespace-nowrap'>CSA Admin</span>"
+    title: "Ces organisations utilisent <span class='nowrap'>CSA Admin</span>"
   pricing:
     title: Un prix simple et juste
     subtitle: du montant facturé via CSA Admin, à payer une fois par an.
@@ -141,6 +148,6 @@ fr:
     description: Application web en code ouvert pour gérer efficacement votre ACP (Agriculture Contractuelle de Proximité). Explorez la démo, ou parlons-en.
     title: CSA Admin - Simplifiez la gestion de votre ACP
     path: /acp/
-  subtitle: Depuis 2014, %{orgs_link} en Suisse, en Allemagne et aux Pays-Bas utilisent CSA Admin et gèrent plus de <span class='font-semibold'>%{baskets_count} paniers</span> par an. Rejoignez-les!
-  subtitle_orgs_link: <span class="whitespace-nowrap">%{orgs_count} organisations</span>
-  title: Simplifiez la gestion de <span class="whitespace-nowrap">votre %{org_name}.</span>
+  subtitle: Depuis 2014, %{orgs_link} en Suisse, en Allemagne et aux Pays-Bas utilisent CSA Admin et gèrent plus de <span class='emphasis'>%{baskets_count} paniers</span> par an. Rejoignez-les!
+  subtitle_orgs_link: <span class="nowrap">%{orgs_count} organisations</span>
+  title: Simplifiez la gestion de <span class="nowrap">votre %{org_name}.</span>

@@ -137,13 +137,6 @@ GEM
       ffi (~> 1.9)
     securerandom (0.4.1)
     servolux (0.13.0)
-    tailwindcss-ruby (4.3.5)
-    tailwindcss-ruby (4.3.5-aarch64-linux-gnu)
-    tailwindcss-ruby (4.3.5-aarch64-linux-musl)
-    tailwindcss-ruby (4.3.5-arm64-darwin)
-    tailwindcss-ruby (4.3.5-x86_64-darwin)
-    tailwindcss-ruby (4.3.5-x86_64-linux-gnu)
-    tailwindcss-ruby (4.3.5-x86_64-linux-musl)
     temple (0.10.7)
     thor (1.5.0)
     tilt (2.10.0)
@@ -173,7 +166,6 @@ DEPENDENCIES
   middleman-inline_svg
   middleman-robots
   ostruct
-  tailwindcss-ruby
 
 BUNDLED WITH
   4.1.4

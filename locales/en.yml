@@ -52,7 +52,7 @@ en:
     shop:
       description: Offer your members <strong>additional products</strong> to enhance their basket with each delivery. An online shop is available on their member account. Stock management included!
       title: Online Shop
-    subtitle: "CSA Admin is built for the specific needs of <span class='whitespace-nowrap'><strong class='text-logo-green'>C</strong>ommunity <strong class='text-logo-green'>S</strong>upported <strong class='text-logo-green'>A</strong>griculture</span>."
+    subtitle: "CSA Admin is built for the specific needs of <strong class='accent'>C</strong>ommunity <strong class='accent'>S</strong>upported <strong class='accent'>A</strong>griculture."
     subtitle2: "Each CSA is unique, so some modules are optional, at your convenience. Other needs? Just ask!"
     title: "Everything you need …"
     title2: "… and much more!"
@@ -99,8 +99,15 @@ en:
     demo: Demo
     faq: FAQ
     features: Features
+    languages_nav: Languages
+    main_nav: Main
     pricing: Pricing
-  logo_alt: "CSA Admin Logo"
+  lightbox:
+    label: Screenshots
+    open: "Enlarge: %{title}"
+    close: Close
+    previous: Previous screenshot
+    next: Next screenshot
   member_account:
     title: Registration and member account
     intro: New members sign up themselves through your online registration form, then manage their own membership from any device, saving your team hours of admin.
@@ -141,6 +148,6 @@ en:
     description: A source-available web app to help you manage your CSA (Community Supported Agriculture) efficiently. Explore the demo, or let's talk.
     title: "CSA Admin - Streamline your CSA management"
     path: /
-  subtitle: "Since 2014, %{orgs_link} in Switzerland, Germany, and the Netherlands have used CSA Admin to manage over <span class='font-semibold'>%{baskets_count} baskets</span> a year. Join them!"
-  subtitle_orgs_link: <span class="whitespace-nowrap">%{orgs_count} organizations</span>
-  title: Streamline your <span class="whitespace-nowrap">%{org_name} management.</span>
+  subtitle: "Since 2014, %{orgs_link} in Switzerland, Germany, and the Netherlands have used CSA Admin to manage over <span class='emphasis'>%{baskets_count} baskets</span> a year. Join them!"
+  subtitle_orgs_link: <span class="nowrap">%{orgs_count} organizations</span>
+  title: Streamline your <span class="nowrap">%{org_name} management.</span>

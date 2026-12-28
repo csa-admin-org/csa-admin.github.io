@@ -1,0 +1,24 @@
+<%# Screenshot lightbox. Each .plate__link points at the full image, so
+    without JavaScript a click simply opens the file. %>
+<dialog class="lightbox" aria-label="<%= t("lightbox.label") %>" data-lightbox>
+  <button type="button" class="lightbox__button lightbox__close" aria-label="<%= t("lightbox.close") %>" data-lightbox-action="close" autofocus>
+    <%= inline_svg "x.svg", class: "lightbox__icon", aria_hidden: true %>
+  </button>
+
+  <figure class="lightbox__figure">
+    <img class="lightbox__image" alt="">
+    <figcaption class="lightbox__caption" aria-live="polite">
+      <span class="lightbox__text"></span>
+      <span class="lightbox__counter"></span>
+    </figcaption>
+  </figure>
+
+  <button type="button" class="lightbox__button lightbox__prev" aria-label="<%= t("lightbox.previous") %>" data-lightbox-action="prev">
+    <%= inline_svg "chevron-left.svg", class: "lightbox__icon", aria_hidden: true %>
+  </button>
+  <button type="button" class="lightbox__button lightbox__next" aria-label="<%= t("lightbox.next") %>" data-lightbox-action="next">
+    <%= inline_svg "chevron-right.svg", class: "lightbox__icon", aria_hidden: true %>
+  </button>
+</dialog>
+
+<%= javascript_include_tag "lightbox", defer: true %>

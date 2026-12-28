@@ -52,7 +52,7 @@ de:
     shop:
       description: Erweitere dein Angebot! Im integrierten <strong>Hofladen</strong> können Mitglieder zusätzliche Produkte bestellen, inklusive Bestandsverwaltung.
       title: Hofladen
-    subtitle: "CSA Admin bietet dir eine breite Palette von Funktionen, die speziell für die Bedürfnisse der <span class='whitespace-nowrap'><strong class='text-logo-green'>So</strong>lidarischen <strong class='text-logo-green'>La</strong>nd<strong class='text-logo-green'>wi</strong>rtschaft</span> ausgerichtet wurden."
+    subtitle: "CSA Admin bietet dir eine breite Palette von Funktionen, die speziell für die Bedürfnisse der <strong class='accent'>So</strong>lidarischen <strong class='accent'>La</strong>nd<strong class='accent'>wi</strong>rtschaft ausgerichtet wurden."
     subtitle2: "Jede Solawi ist einzigartig, daher sind einige Module optional, ganz nach deinem Bedarf. Weitere Bedürfnisse? Einfach fragen!"
     title: "Alles, was du brauchst …"
     title2: "… und noch viel mehr!"
@@ -99,8 +99,15 @@ de:
     demo: Demo
     faq: FAQ
     features: Funktionen
+    languages_nav: Sprachen
+    main_nav: Hauptmenü
     pricing: Preis
-  logo_alt: "CSA Admin Logo"
+  lightbox:
+    label: Screenshots
+    open: "Vergrössern: %{title}"
+    close: Schliessen
+    previous: Vorheriger Screenshot
+    next: Nächster Screenshot
   member_account:
     title: Anmeldung und Mitgliederbereich
     intro: "Neue Mitglieder melden sich selbst über dein Online-Anmeldeformular an und verwalten ihr Abonnement danach selbstständig von jedem Gerät aus: eine grosse Zeitersparnis für den Hof."
@@ -115,7 +122,7 @@ de:
   organizations:
     logo_alt: "Logo von %{name}"
     subtitle: Ob Verein, Genossenschaft, Unternehmen oder Einzelperson, CSA Admin passt sich deinen Bedürfnissen an.
-    title: "Diese Solawis nutzen <span class='whitespace-nowrap'>CSA Admin</span>"
+    title: "Diese Solawis nutzen <span class='nowrap'>CSA Admin</span>"
   pricing:
     title: Einfache, faire Preisgestaltung
     subtitle: des über CSA Admin fakturierten Betrags, einmal jährlich zu bezahlen.
@@ -141,6 +148,6 @@ de:
     description: Quelloffene Webanwendung zur effizienten Verwaltung deiner Solawi (Solidarische Landwirtschaft). Entdecke die Demo, oder lass uns sprechen.
     title: "CSA Admin - Effizientere Verwaltung deiner Solawi"
     path: /solawi/
-  subtitle: Seit 2014 nutzen %{orgs_link} in der Schweiz, Deutschland und den Niederlanden CSA Admin und verteilen jährlich über <span class='font-semibold'>%{baskets_count} Anteile</span>. Mach mit!
-  subtitle_orgs_link: <span class="whitespace-nowrap">%{orgs_count} Organisationen</span>
-  title: Effizientere <span class="whitespace-nowrap">%{org_name}-Verwaltung.</span>
+  subtitle: Seit 2014 nutzen %{orgs_link} in der Schweiz, Deutschland und den Niederlanden CSA Admin und verteilen jährlich über <span class='emphasis'>%{baskets_count} Anteile</span>. Mach mit!
+  subtitle_orgs_link: <span class="nowrap">%{orgs_count} Organisationen</span>
+  title: Effizientere <span class="nowrap">%{org_name}-Verwaltung.</span>

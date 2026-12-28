@@ -12,7 +12,7 @@ Public site for [CSA Admin](https://csa-admin.org). Three locales, one landing p
 | FR (ACP) | `/acp/` | https://admin.acp-admin.ch/demo/new |
 | DE (Solawi) | `/solawi/` | https://admin.solawi-admin.org/demo/new |
 
-Middleman 4 + Tailwind v4 + Lucide icons (same set as the app). Copy lives in `locales/{en,fr,de}.yml`. Shared layout in `source/_index.erb`.
+Middleman 4 + plain CSS + Lucide icons (same set as the app). Copy lives in `locales/{en,fr,de}.yml`. Shared layout in `source/_index.erb`. Styles live in `source/stylesheets/site.css`, hand-written, with no CSS build step.
 
 Terms and the DPA are English only, at `/terms/` and `/dpa/`. Every locale footer links to them.
 
@@ -23,8 +23,6 @@ Ruby version is `.ruby-version`. Then:
 ```sh
 bundle install
 ```
-
-Tailwind is invoked by Middleman’s `external_pipeline` (`tailwindcss-ruby`). You do not run a separate CSS watcher.
 
 ## Preview
 
@@ -42,7 +40,7 @@ Locale switches in development are host-relative (`/`, `/acp/`, `/solawi/`) so M
 
 ## Screenshots
 
-Hero mosaic and member-area images live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships,member-deliveries,member-registration}.webp`). Recapture them against the local demo hosts (mise's dev proxy):
+Hero and member-area screenshots live in `source/images/screenshots/` (`{en,fr,de}-{analytics,dashboard,memberships,member-deliveries,member-registration}.webp`). Recapture them against the local demo hosts (mise's dev proxy):
 
 ```sh
 bin/screenshots
@@ -56,7 +54,7 @@ Needs `agent-browser`, `cwebp`, and `AUTO_SIGN_IN_ADMIN_EMAIL` on:
 | EN | `https://admin.csa-admin.<HOST_SUFFIX>` | `https://members.csa-admin.<HOST_SUFFIX>` |
 | DE | `https://admin.solawi-admin.<HOST_SUFFIX>` | `https://mitglieder.solawi-admin.<HOST_SUFFIX>` |
 
-Admin shots are 1440×900 at 2×, member-area shots 1120×800 at 2×, encoded as WebP quality 80. Dashboard uses `?welcome=false` so the demo welcome pane stays out of the mosaic. `HOST_SUFFIX` is required: the local csa-admin host suffix, `csa-admin.<proxy tld>` behind pitchfork's dev proxy (`csa-admin.localhost` by default), e.g. `HOST_SUFFIX=csa-admin.localhost bin/screenshots`. For plain `bin/dev`, use `HOST_SCHEME=http HOST_SUFFIX=csa-admin.localhost:3000`. Prefix it with `<tree>.` to capture against a worktree server. `bin/screenshots members` captures the member area only.
+Admin shots are 1440×900 at 2×, member-area shots 1120×800 at 2×, encoded as WebP quality 80. Dashboard uses `?welcome=false` so the demo welcome pane stays out of the screenshot. `HOST_SUFFIX` is required: the local csa-admin host suffix, `csa-admin.<proxy tld>` behind pitchfork's dev proxy (`csa-admin.localhost` by default), e.g. `HOST_SUFFIX=csa-admin.localhost bin/screenshots`. For plain `bin/dev`, use `HOST_SCHEME=http HOST_SUFFIX=csa-admin.localhost:3000`. Prefix it with `<tree>.` to capture against a worktree server. `bin/screenshots members` captures the member area only.
 
 ## Build and publish
 
